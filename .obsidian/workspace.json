@@ -1,0 +1,242 @@
+{
+  "main": {
+    "id": "ec509822d1d05953",
+    "type": "split",
+    "children": [
+      {
+        "id": "1d6f7d4d348c691d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1825026f63d0e200",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Computer Science/Discrete Math/Trees and Traversals.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Trees and Traversals"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dbe49549c74ccc6f",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb3ef5d5b65ecf8a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "05152645e348a856",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5805290b194c7330",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2cab45b18e16993b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ff30751cdc9d2f88",
+    "type": "split",
+    "children": [
+      {
+        "id": "0709c12720de96f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24f28256ccb7a84e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "HERA ; Improving Long Document Summarization using Large Language Models with Context Packaging and Reordering.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9cb931ba2639c4f9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "860f359d270e7373",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cfc1f0fa4afaca9c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b5d865c53a7cdea6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "remotely-save:Remotely Save": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "1825026f63d0e200",
+  "lastOpenFiles": [
+    "Computer Science/Discrete Math/Sets and Set Operations.md",
+    "Computer Science/Discrete Math/Relations and Functions.md",
+    "Computer Science/Discrete Math/Quantifiers and Predicate Logic.md",
+    "Vault-Index.md",
+    "OpenCode/INDEX.md",
+    "OpenCode/Opencode INDEX.md",
+    "Maths/Mechanics/Proofs/06 Moment of Inertia/06.5 Rolling Motion Proof.md",
+    "Maths/Mechanics/Proofs/06 Moment of Inertia/06.4 Compound Pendulum Proof.md",
+    "Maths/Mechanics/Proofs/06 Moment of Inertia/06.3 Rotational KE Angular Momentum Proof.md",
+    "Maths/Mechanics/Proofs/06 Moment of Inertia/06.2 MI Standard Bodies Proof.md",
+    "Maths/Mechanics/Proofs/06 Moment of Inertia/06.1 MI Definition Theorems Proof.md",
+    "Maths/Mechanics/Proofs/04 Circular Motion/04.5 Proofs Spherical Surfaces.md",
+    "Maths/Mechanics/Proofs/04 Circular Motion/04.4 Proofs Banked Tracks.md",
+    "Maths/Mechanics/Proofs/04 Circular Motion/04.3 Proofs Horizontal Vertical Circles.md",
+    "Maths/Mechanics/Proofs/04 Circular Motion/04.2 Proofs Conical Pendulum.md",
+    "Maths/Mechanics/Proofs/04 Circular Motion/04.1 Proofs Uniform Circular Motion.md",
+    "Maths/Mechanics/Proofs/05 SHM/05.5 Proofs Damped Forced Oscillations.md",
+    "Maths/Mechanics/Proofs/05 SHM/05.4 Proofs Energy in SHM.md",
+    "Maths/Mechanics/Proofs/05 SHM/05.3 Proofs Simple Pendulum.md",
+    "Maths/Mechanics/Proofs/05 SHM/05.2 Proofs Spring Systems.md",
+    "Maths/Mechanics/Proofs/05 SHM/05.1 Proofs SHM Definition Characteristics.md",
+    "Maths/Mechanics/Proofs/01 Kinematics/01.6 Proofs Graphical Methods.md",
+    "Maths/Mechanics/Proofs/01 Kinematics/01.5 Proofs Variable Acceleration.md",
+    "Maths/Mechanics/Proofs/01 Kinematics/01.4 Proofs Relative Motion.md",
+    "Maths/Mechanics/Proofs/01 Kinematics/01.3 Proofs Projectile Motion.md",
+    "Maths/Mechanics/Proofs/01 Kinematics/01.2 Proofs SUVAT.md",
+    "Maths/Mechanics/Proofs/06 Moment of Inertia",
+    "Maths/Mechanics/Proofs/05 SHM",
+    "Maths/Mechanics/Proofs/04 Circular Motion",
+    "Maths/Mechanics/Proofs/03 Statics",
+    "Maths/Mechanics/Proofs/02 Dynamics",
+    "Maths/Mechanics/Proofs/01 Kinematics",
+    "Maths/Mechanics/Proofs",
+    "Maths/Mechanics/06 Moment of Inertia",
+    "Maths/Mechanics/05 SHM",
+    "Maths/Mechanics/04 Circular Motion",
+    "Computer Science/DSA/Algo/04 Sliding Window/Pasted image 20260502202918.png",
+    "Computer Science/DSA/Algo/04 Sliding Window/Pasted image 20260502202859.png",
+    "Computer Science/DSA/Algo/04 Sliding Window/Pasted image 20260502202850.png",
+    "Computer Science/DSA/Algo/04 Sliding Window/Pasted image 20260502202805.png",
+    "Computer Science/DSA/Algo/04-Sliding-Window/Pasted image 20260502202918.png",
+    "Computer Science/DSA/Algo/04-Sliding-Window/Pasted image 20260502202859.png",
+    "Computer Science/DSA/Algo/04-Sliding-Window/Pasted image 20260502202850.png",
+    "Computer Science/DSA/Algo/04-Sliding-Window/Pasted image 20260502202805.png",
+    "DSA/Algo/04-Sliding-Window/Pasted image 20260502202859.png",
+    "DSA/Algo/04-Sliding-Window/Pasted image 20260502202918.png"
+  ]
+}

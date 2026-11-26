@@ -1,0 +1,25 @@
+/* IT-format callouts — enable in Settings → Appearance → CSS snippets */
+/* Usage: > [!intuition] The Intuition   |   > [!math] The Math   |   > [!context] AI Context */
+
+.callout[data-callout="intuition"] {
+  --callout-color: 155, 170, 255;
+  --callout-icon: "lightbulb";
+  background: rgba(155,170,255,0.07);
+}
+.callout[data-callout="math"] {
+  --callout-color: 255, 196, 90;
+  --callout-icon: "function-square";
+  background: rgba(255,196,90,0.06);
+}
+.callout[data-callout="context"] {
+  --callout-color: 120, 200, 160;
+  --callout-icon: "compass";
+  background: rgba(120,200,160,0.06);
+}
+.callout[data-callout="pitfall"] {
+  --callout-color: 255, 120, 120;
+  --callout-icon: "alert-triangle";
+}
+
+/* subtle formula emphasis inside math callouts */
+.callout[data-callout="math"] .MathJax { color: var(--text-normal); }
