@@ -80,7 +80,7 @@ $$\binom{6}{3}\binom{7}{2} + \binom{6}{4}\binom{7}{1} + \binom{6}{5}\binom{7}{0}
 ## Cross-Track Connections
 
 
-- [[Discrete_Math_Index]] — counting principles formalized on the CS side
+- [[Discrete Math_Index]] — counting principles formalized on the CS side
 
 
 **Up:** [[Permutations Combinations_Index]] · [[Maths]]

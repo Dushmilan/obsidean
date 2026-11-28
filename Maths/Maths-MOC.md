@@ -89,7 +89,7 @@ All 33 notes hit by the tooling crash are resolved:
 | [[Log Laws and Identities|Log-Laws-and-Identities]] | 📍 pointer-only | see note's Connections section |
 | [[Logarithmic Equations and Inequalities|Logarithmic-Equations-and-Inequalities]] | ✅ restored | [[05 Applications of First Order ODEs]] |
 | [[05 Partial Fractions|05-Partial-Fractions]] | 📍 pointer-only | see note's Connections section |
-| [[06 Permutations Combinations|06-Permutations-Combinations]] | ✅ restored | [[Discrete_Math_Index]] |
+| [[06 Permutations Combinations|06-Permutations-Combinations]] | ✅ restored | [[Discrete Math_Index]] |
 | [[07 Binomial Theorem|07-Binomial-Theorem]] | 📍 pointer-only | see note's Connections section |
 | [[Binomial Approximations|Binomial-Approximations]] | 📍 pointer-only | see note's Connections section |
 | [[08 Mathematical Induction|08-Mathematical-Induction]] | ✅ restored | [[Induction and Recursion]] |
