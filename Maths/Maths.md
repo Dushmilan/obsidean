@@ -111,6 +111,7 @@ L33–L35 are Quiz 3 and Final Course reviews, covered by cluster 26 (Quiz and F
 | [[Cross/Maths Cross_Index]] | Cross-track connections, problem patterns, formula sheets |
 | [[Maths Reference_Index]] | Code patterns, papers, external resources |
 | `Reference/Math-Note-Template.md` | The 8-block math note template & style guide |
+| [[Maths-MOC]] | Cross-track connections (MOC index) |
 
 ---
 

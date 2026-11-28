@@ -30,14 +30,7 @@ tags: [vault-map, navigation]
 
 ## Active Projects
 
-| Project | Note | Status |
-|---------|------|--------|
-| CodeCoach-AI | [[codecoach-ai]] | 🟢 Active |
-| Twinkle-Hearts | [[twinkle-hearts]] | 🟢 Active |
-| MARC Voxel Pointcloud | [[marc-voxel-pointcloud]] | 🟢 Active |
-| SuperApp Mobile X | [[superapp-mobile-x]] | 🟢 Active |
-| WSO2 Oxygen-UI | [[wso2-oxygen-ui]] | 🟢 Active |
-| WSO2 APIM | [[wso2-product-apim]] | 🟢 Active |
+Projects: list current ones at session start. Do not invent project rows.
 
 ## Memory Files (Always Load)
 
@@ -51,9 +44,13 @@ tags: [vault-map, navigation]
 
 Load these only when the task requires them:
 
-- `Knowledge Base/Concepts/*.md` — Technical concepts
-- `Knowledge Base/Code Patterns/*.md` — Reusable patterns
-- `Knowledge Base/Papers/*.md` — Academic papers
+- `Profile/identity.md` — Who am I, really
+- `Profile/tech-stack.md` — Languages, frameworks, AI/ML, tools
+- `Profile/coding-style.md` — Architecture, conventions, naming
+- `Profile/design-philosophy.md` — Aesthetic, animation, UI principles
+- `Profile/goals.md` — Projects, career goals, communication preferences
+- `Memory/rules.md` — Session protocols, dumping rules, workflow
+- `Memory/session-handoff.md` — Current session state (update at session end)
 - `Decisions/*.md` — Past architectural decisions
 - `Projects/*.md` — Specific project status
 
@@ -85,14 +82,11 @@ Load these only when the task requires them:
 | Spreadsheets | `xlsx` |
 | MCP servers | `mcp-builder` |
 | Cloudflare / Workers | `cloudflare`, `workers-best-practices`, `wrangler` |
-| Creating new skills | `skill-creator` |
-| Planning / stress-testing | `grill-me` |
-| Breaking into issues | `to-issues` |
-| Brand / visual identity | `brand-guidelines`, `brandkit` |
-| TDD | `tdd` |
-| Architecture improvement | `improve-codebase-architecture` |
-
 ## Session Protocol
+
+1. **Start:** Read `Profile/` + `Memory/rules.md` + `Memory/session-handoff.md`
+2. **During:** Save to `Knowledge Base/`, `Decisions/`, or `Inbox/` as needed
+3. **End:** Update `Memory/session-handoff.md` with current state
 
 1. **Start:** Read `Profile/` + `Memory/rules.md` + `Memory/session-handoff.md`
 2. **During:** Save to `Knowledge Base/`, `Decisions/`, or `Inbox/` as needed
