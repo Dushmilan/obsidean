@@ -183,4 +183,4 @@ This is the "integrate continuously" strategy — the longer you diverge, the mo
 ---
 
 
-**Up:** [[Software_Engineering_Index]] · [[Computer-Science_Index]]
+**Up:** [[Software Engineering_Index]] · [[Computer-Science_Index]]

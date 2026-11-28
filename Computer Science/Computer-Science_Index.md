@@ -19,7 +19,7 @@ Sub-vault entry point for Computer Science. Each track is its own sub-vault with
 | --- | -------------------------------- | ------------------------------------------------------ | ----- | ------ |
 | 1   | **Discrete Math**                | [[Discrete Math/Discrete_Math_Index.md]]               | 12    | Done   |
 | 2   | **Databases**                    | [[Databases/Databases_Index.md]]                       | 12    | Done   |
-| 3   | **Software Engineering**         | [[Software Engineering/Software_Engineering_Index.md]] | 11    | Done   |
+| 3   | **Software Engineering**         | [[Software Engineering/Software Engineering_Index.md]] | 11    | Done   |
 | 4   | **Python**                       | [[Python/Python_Index.md]]                             | 11    | Done   |
 | 5   | **C**                            | [[C/C_Index.md]]                                       | 11    | Done   |
 | 6   | **Java**                         | [[Java/Java_Index.md]]                                 | 11    | Done   |

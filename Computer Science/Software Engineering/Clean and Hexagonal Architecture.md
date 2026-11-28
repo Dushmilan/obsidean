@@ -195,4 +195,4 @@ The domain/use-case tests run in milliseconds with zero infrastructure.
 ---
 
 
-**Up:** [[Software_Engineering_Index]] · [[Computer-Science_Index]]
+**Up:** [[Software Engineering_Index]] · [[Computer-Science_Index]]

@@ -140,4 +140,4 @@ def test_sort_is_idempotent(xs):
 ---
 
 
-**Up:** [[Software_Engineering_Index]] · [[Computer-Science_Index]]
+**Up:** [[Software Engineering_Index]] · [[Computer-Science_Index]]

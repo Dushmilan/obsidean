@@ -185,4 +185,4 @@ The fear comes from big-bang releases; the cure is making every release boring.
 ---
 
 
-**Up:** [[Software_Engineering_Index]] · [[Computer-Science_Index]]
+**Up:** [[Software Engineering_Index]] · [[Computer-Science_Index]]

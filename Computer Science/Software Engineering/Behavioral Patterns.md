@@ -216,4 +216,4 @@ EditCommand last = undoStack.pop(); last.undo();   // undo in reverse
 ---
 
 
-**Up:** [[Software_Engineering_Index]] · [[Computer-Science_Index]]
+**Up:** [[Software Engineering_Index]] · [[Computer-Science_Index]]

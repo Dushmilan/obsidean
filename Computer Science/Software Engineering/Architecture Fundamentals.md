@@ -164,4 +164,4 @@ PaymentGateway gateway = new StripeAdapter(config.stripe());  // one line to swa
 ---
 
 
-**Up:** [[Software_Engineering_Index]] · [[Computer-Science_Index]]
+**Up:** [[Software Engineering_Index]] · [[Computer-Science_Index]]
