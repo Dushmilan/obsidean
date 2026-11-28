@@ -44,10 +44,10 @@ outputs = model(**inputs)
 - Replicate `pipeline()` manually and verify `padding` + `attention_mask` gives same logits as single-sequence inference
 - Question for self-check: <e.g., What task does `roberta-large-mnli` perform?>
 
-**AI Context:** This file covers <scope>. Prereq [[prev-note]] → Next [[next-note]]. Connects to [[03-How-Transformers-Work]] / [[Deep-Learning_Index]].
+**AI Context:** This file covers <scope>. Prereq [[prev-note]] → Next [[next-note]]. Connects to [[03 How Transformers Work]] / [[Deep Learning_Index]].
 
 ---
 Source: https://huggingface.co/learn/llm-course/chapterX/Y (verified YYYY-MM-DD)
 Key Paper: ["Attention Is All You Need"](https://arxiv.org/abs/1706.03762)
 Hub: `huggingface-cli login` → `model.push_to_hub()` / `tokenizer.push_to_hub()` — `config.json` + `model.safetensors`
-Up: [[HuggingFace-LLM-Course_Index]]
+Up: [[HuggingFace LLM Course_Index]]

@@ -45,17 +45,17 @@ Kinematics [[Physics/02-Mechanics/02.1-Kinematics\|02.1]] · Gravitation [[Physi
 
 ## Cross-course links
 
-- Vectors from [[Maths/Vector-Methods/Vector_Methods_Index.md|Vector Methods]] are prerequisites for Gen Phys 1 kinematics and dynamics.
-- Derivatives from Calculus ([[Maths/Pure/04-Calculus/04-Calculus_Index.md|Pure Calculus]]) feed directly into Differential Equations.
-- Modular arithmetic and groups ([[Maths/Abstract-Algebra-1/03-Modular-Arithmetic|03]], [[Maths/Abstract-Algebra-1/04-Groups-Definition-and-Examples|04]]) formalize structures that Linear Algebra generalizes.
+- Vectors from [[Maths/Vector Methods/Vector Methods_Index.md|Vector Methods]] are prerequisites for Gen Phys 1 kinematics and dynamics.
+- Derivatives from Calculus ([[Maths/Pure/04 Calculus/04 Calculus_Index.md|Pure Calculus]]) feed directly into Differential Equations.
+- Modular arithmetic and groups ([[Maths/Abstract Algebra 1/03 Modular Arithmetic|03]], [[Maths/Abstract Algebra 1/04 Groups Definition and Examples|04]]) formalize structures that Linear Algebra generalizes.
 
 ---
 
 **Base Attachments (merged 2026-09-01 — originals deleted):**
-- Zeroth Law [[Physics/03-Thermal-Physics/GP1-Supplement-Zeroth-Law|GP1-Supplement-Zeroth-Law]] → [[Physics/03-Thermal-Physics/03-Thermal-Physics_Index|Physics/03-Thermal-Physics]] + [[Maths/Abstract-Algebra-1/01-Sets-Relations-Functions|Maths/Abstract-Algebra-1]]
-- Thermal Machines [[Physics/03-Thermal-Physics/GP1-Supplement-Thermal-Machines|GP1-Supplement-Thermal-Machines]] → [[Physics/03-Thermal-Physics/03-Thermal-Physics_Index|Physics/03-Thermal-Physics]]
-- Lloyd's Mirror [[Physics/04-Waves-Optics/GP1-Supplement-Lloyds-Mirror|GP1-Supplement-Lloyds-Mirror]] → [[Physics/04-Waves-Optics/04-Waves-Optics_Index|Physics/04-Waves-Optics]]
-- Special Relativity [[Physics/04-Waves-Optics/GP1-Supplement-Special-Relativity|GP1-Supplement-Special-Relativity]] → [[Physics/04-Waves-Optics/04-Waves-Optics_Index|Physics/04-Waves-Optics]] + [[Physics/02-Mechanics/02-Mechanics_Index|Physics/02-Mechanics]]
+- Zeroth Law [[Physics/03 Thermal Physics/GP1 Supplement Zeroth Law|GP1-Supplement-Zeroth-Law]] → [[Physics/03 Thermal Physics/03 Thermal Physics_Index|Physics/03-Thermal-Physics]] + [[Maths/Abstract Algebra 1/01 Sets Relations Functions|Maths/Abstract-Algebra-1]]
+- Thermal Machines [[Physics/03 Thermal Physics/GP1 Supplement Thermal Machines|GP1-Supplement-Thermal-Machines]] → [[Physics/03 Thermal Physics/03 Thermal Physics_Index|Physics/03-Thermal-Physics]]
+- Lloyd's Mirror [[Physics/04 Waves Optic/GP1 Supplement Lloyds Mirror|GP1-Supplement-Lloyds-Mirror]] → [[Physics/04 Waves Optic/04 Waves Optics_Index|Physics/04-Waves-Optics]]
+- Special Relativity [[Physics/04 Waves Optic/GP1 Supplement Special Relativity|GP1-Supplement-Special-Relativity]] → [[Physics/04 Waves Optic/04 Waves Optics_Index|Physics/04-Waves-Optics]] + [[Physics/02 Mechanics/02 Mechanics_Index|Physics/02-Mechanics]]
 - Cross-index mirror: [[Physics/Cross/Physics-Cross-Index#🎓 University GP1 Supplements — Base Attachments|Physics Cross — GP1 Attachments]]
 
 **Up:** [[Physics_Index]] → [[Vault-Index]] | **Origin folder archived:** `University/Semester 1/` merged 2026-09-01

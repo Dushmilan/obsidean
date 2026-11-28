@@ -14,4 +14,4 @@ Cross-cluster bridges (rare). Populated as needed when future clusters require s
 
 ---
 
-**Up:** [[Linear-Algebra]]
+**Up:** [[Linear Algebra_Index]]

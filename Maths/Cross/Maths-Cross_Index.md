@@ -102,22 +102,22 @@ tags: [maths, cross-reference, problem-patterns, notation, applications]
 
 | Topic | File |
 |-------|------|
-| Vector Algebra | [[Vector-Methods/12.2-Vectors]] |
-| Dot Product | [[Vector-Methods/12.3-Dot-Product]] |
-| Cross Product & Triple Products | [[Vector-Methods/12.4-Cross-Product]] |
-| Lines & Planes | [[Vector-Methods/12.5-Equations-of-Lines-and-Planes]] |
-| Cylinders & Quadric Surfaces | [[Vector-Methods/12.6-Cylinders-and-Quadratic-Surfaces]] |
-| Vector Functions | [[Vector-Methods/13.1-Vector-Functions-and-Space-Curves]] |
-| Derivatives & Integrals | [[Vector-Methods/13.2-Derivatives-and-Integrals]] |
-| Arc Length & Curvature | [[Vector-Methods/13.3-Arc-Length-and-Curvature]] |
-| Motion in Space | [[Vector-Methods/13.4-Motion-in-Space]] |
+| Vector Algebra | [[Maths/Vector Methods/12.2 Vectors]] |
+| Dot Product | [[Maths/Vector Methods/12.3 Dot Product]] |
+| Cross Product & Triple Products | [[Maths/Vector Methods/12.4 Cross Product]] |
+| Lines & Planes | [[Maths/Vector Methods/12.5 Equations of Lines and Planes]] |
+| Cylinders & Quadric Surfaces | [[Maths/Vector Methods/12.6 Cylinders and Quadratic Surfaces]] |
+| Vector Functions | [[Maths/Vector Methods/13.1 Vector Functions and Space Curves]] |
+| Derivatives & Integrals | [[Maths/Vector Methods/13.2 Derivatives and Integrals]] |
+| Arc Length & Curvature | [[Maths/Vector Methods/13.3 Arc Length and Curvature]] |
+| Motion in Space | [[Maths/Vector Methods/13.4 Motion in Space]] |
 
 ---
 
 ## 🔗 Quick Links
 
 - [[Maths]]
-- [[Vector_Methods_Index]]
+- [[Vector Methods_Index]]
 - [[Maths-Reference_Index]]
 - [[Physics-Cross-Index]]
 

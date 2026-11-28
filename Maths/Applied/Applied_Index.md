@@ -14,12 +14,12 @@ tags: [maths, applied, mechanics, index, a-level]
 
 | # | Topic | Hub | Subtopics | Status |
 |---|-------|-----|-----------|--------|
-| 1 | **Kinematics** | [[01-Kinematics/01-Kinematics_Index.md]] | 6 | Done |
-| 2 | **Dynamics** | [[02-Dynamics/02-Dynamics_Index.md]] | 6 | Done |
-| 3 | **Statics** | [[03-Statics/03-Statics_Index.md]] | 6 | Done |
-| 4 | **Circular Motion** | [[04-Circular-Motion/04-Circular-Motion_Index.md]] | 5 | Done |
-| 5 | **Simple Harmonic Motion** | [[05-SHM/05-SHM_Index.md]] | 5 | Done |
-| 6 | **Moment of Inertia & Rigid Bodies** | [[06-Moment-of-Inertia/06-Moment-of-Inertia_Index.md]] | 5 | Done |
+| 1 | **Kinematics** | [[Maths/Mechanics/01 Kinematics/01 Kinematics_Index.md]] | 6 | Done |
+| 2 | **Dynamics** | [[Maths/Mechanics/02 Dynamics/02 Dynamics_Index.md]] | 6 | Done |
+| 3 | **Statics** | [[Maths/Mechanics/03 Statics/03 Statics_Index.md]] | 6 | Done |
+| 4 | **Circular Motion** | [[Maths/Mechanics/04 Circular Motion/04 Circular Motion_Index.md]] | 5 | Done |
+| 5 | **Simple Harmonic Motion** | [[Maths/Mechanics/05 SHM/05 SHM_Index.md]] | 5 | Done |
+| 6 | **Moment of Inertia & Rigid Bodies** | [[Maths/Mechanics/06 Moment of Inertia/06 Moment of Inertia_Index.md]] | 5 | Done |
 
 **Total:** 6 topics, 33 subtopics + 33 proofs
 
@@ -41,12 +41,12 @@ Applied/Proofs/
 
 ## Quick Navigation
 
-- **Kinematics:** [[01-Kinematics/01.1-Displacement-Velocity-Acceleration]] → [[01-Kinematics/01.6-Graphical-Methods]]
-- **Dynamics:** [[02-Dynamics/02.1-Newtons-Laws]] → [[02-Dynamics/02.6-Variable-Mass]]
-- **Statics:** [[03-Statics/03.1-Forces-in-Equilibrium]] → [[03-Statics/03.6-Rigid-Bodies-Equilibrium]]
-- **Circular Motion:** [[04-Circular-Motion/04.1-Uniform-Circular-Motion]] → [[04-Circular-Motion/04.5-Spherical-Surfaces]]
-- **SHM:** [[05-SHM/05.1-SHM-Definition-Characteristics]] → [[05-SHM/05.5-Damped-Forced-Oscillations]]
-- **Moment of Inertia:** [[06-Moment-of-Inertia/06.1-MI-Definition-Theorems]] → [[06-Moment-of-Inertia/06.5-Rolling-Motion]]
+- **Kinematics:** [[Maths/Mechanics/01 Kinematics/01.1 Displacement Velocity Acceleration]] → [[Maths/Mechanics/01 Kinematics/01.6 Graphical Methods]]
+- **Dynamics:** [[Maths/Mechanics/02 Dynamics/02.1 Newtons Laws]] → [[Maths/Mechanics/02 Dynamics/02.6 Variable Mass]]
+- **Statics:** [[Maths/Mechanics/03 Statics/03.1 Forces in Equilibrium]] → [[Maths/Mechanics/03 Statics/03.6 Rigid Bodies Equilibrium]]
+- **Circular Motion:** [[Maths/Mechanics/04 Circular Motion/04.1 Uniform Circular Motion]] → [[Maths/Mechanics/04 Circular Motion/04.5 Spherical Surfaces]]
+- **SHM:** [[Maths/Mechanics/05 SHM/05.1 SHM Definition Characteristics]] → [[Maths/Mechanics/05 SHM/05.5 Damped Forced Oscillations]]
+- **Moment of Inertia:** [[Maths/Mechanics/06 Moment of Inertia/06.1 MI Definition Theorems]] → [[Maths/Mechanics/06 Moment of Inertia/06.5 Rolling Motion]]
 
 ---
 

@@ -27,7 +27,7 @@ Sub-vault entry point for Computer Science. Each track is its own sub-vault with
 | 8   | **React**                        | [[React/React_Index.md]]                               | 11    | Done   |
 | 9   | **Node.js**                      | [[Node/Node_Index.md]]                                 | 13    | Done   |
 | 10  | **FastAPI**                      | [[FastAPI/FastAPI_Index.md]]                           | 11    | Done   |
-| 11  | **Data Structures & Algorithms** | [[DSA/DSA.md]]                                         | 59    | Done   |
+| 11  | **Data Structures & Algorithms** | [[DSA/DSA.md]]                                         | 61    | Done   |
 | 12  | **Machine Learning**             | [[Machine Learning/Machine Learning_Index.md]]         | 12    | ✅ Complete — merged from `Knowledge Base/` 2026-09-01 |
 | 13  | **Deep Learning**                | [[Deep Learning/Deep Learning_Index.md]]               | 11    | ✅ Complete — merged from `Knowledge Base/` 2026-09-01 |
 | 14  | **HuggingFace LLM Course**       | [[HuggingFace LLM Course/HuggingFace LLM Course_Index.md]] | 13 | ✅ Ch1–5 (2026-09-14) — merged from `Knowledge Base/` |
@@ -35,7 +35,7 @@ Sub-vault entry point for Computer Science. Each track is its own sub-vault with
 | 16  | **Networking**                   | [[Networking/Networking_Index.md]]                     | 42    | ✅ Done — NAT + HTTP + CDN clusters 2026-09-15; 5 subfolders (IP Basics/Routing/NAT/HTTP/CDN) 2026-09-21 |
 | 17  | **DDIA**                         | [[DDIA/DDIA_Index.md]]                                 | 1     | 📖 In Progress — Ch 1 (2026-09-20) |
 
-**Total:** 17 tracks, ~249 notes
+**Total:** 17 tracks, 268 notes
 
 ---
 

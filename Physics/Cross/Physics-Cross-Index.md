@@ -125,7 +125,7 @@ tags: [physics, cross-reference, problem-patterns, notation, derivations, maths-
 - [[Physics_Index]]
 - [[Physics-Reference-Index]]
 - [[Maths-Cross_Index]]
-- [[01.1-SI-Base-Units-Proofs]]
+- [[01.1 SI Base Units Proofs]]
 
 ---
 

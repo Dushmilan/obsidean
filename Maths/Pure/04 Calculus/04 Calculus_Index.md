@@ -17,9 +17,9 @@ Sub-vault index for the **Calculus** topic.
 | # | Subtopic | Sub-Vault |
 |---|----------|-----------|
 | 1 | Limits & Continuity | [[01 Limits Continuity/Limits Continuity_Index.md]] |
-| 2 | Differentiation | [[02-Differentiation/Differentiation_Index.md]] |
+| 2 | Differentiation | [[Maths/Pure/04 Calculus/02 Differentiation/Differentiation_Index.md]] |
 | 3 | Applications of Differentiation | [[03 Applications of Differentiation/Applications of Differentiation_Index.md]] |
-| 4 | Integration | [[04-Integration/Integration_Index.md]] |
+| 4 | Integration | [[Maths/Pure/04 Calculus/04 Integration/Integration_Index.md]] |
 | 5 | Applications of Integration | [[05 Applications of Integration/Applications of Integration_Index.md]] |
 | 6 | Differential Equations (Linear) | [[06 Differential Equations/Differential Equations_Index.md]] |
 | 7 | Series & Expansions | [[07 Series Expansions/Series Expansions_Index.md]] |
