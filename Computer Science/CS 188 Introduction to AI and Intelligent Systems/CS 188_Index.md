@@ -16,7 +16,7 @@ tags:
 
 ---
 
-**Up:** [[Vault-Index]] · [[Computer-Science_Index]]
+**Up:** [[Computer-Science_Index]]
 
 ---
 

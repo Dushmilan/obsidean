@@ -110,7 +110,7 @@ Every subject hub links every other — jump anywhere from here.
 | ⚛️ Physics | [[Physics_Index]] |
 | 📊 Statistics | [[Stats_Index]] |
 | 💻 Computer Science | [[Computer-Science_Index]] |
-| 🤖 CS 188 — AI | [[CS-188_Index]] |
+| 🤖 CS 188 — AI | [[Computer Science/CS 188 Introduction to AI and Intelligent Systems/CS 188_Index|CS 188_Index]] |
 | 🤗 HuggingFace LLM Course | [[HuggingFace LLM Course_Index]] |
 | 🧠 Machine Learning | [[Machine Learning_Index]] |
 | 🔢 Deep Learning | [[Deep Learning_Index]] |

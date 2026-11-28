@@ -34,8 +34,9 @@ Sub-vault entry point for Computer Science. Each track is its own sub-vault with
 | 15  | **ML/DL Flashcards**             | [[Flashcards ML DL]]                                   | 1     | Spaced repetition |
 | 16  | **Networking**                   | [[Networking/Networking_Index.md]]                     | 42    | ✅ Done — NAT + HTTP + CDN clusters 2026-09-15; 5 subfolders (IP Basics/Routing/NAT/HTTP/CDN) 2026-09-21 |
 | 17  | **DDIA**                         | [[DDIA/DDIA_Index.md]]                                 | 1     | 📖 In Progress — Ch 1 (2026-09-20) |
+| 18  | **CS 188 — Intro to AI and Intelligent Systems** | [[Computer Science/CS 188 Introduction to AI and Intelligent Systems/CS 188_Index|CS 188_Index]] | 4 | Done |
 
-**Total:** 17 tracks, 268 notes
+**Total:** 18 tracks, 272 notes
 
 ---
 
