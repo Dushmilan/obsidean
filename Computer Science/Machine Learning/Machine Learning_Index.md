@@ -25,4 +25,6 @@ Machine Learning is the discipline of getting computers to learn patterns from d
 
 ---
 
-**Up:** [[Vault-Index]] · [[Computer-Science_Index]]
+| HERA Long Document Summarization | [[Computer Science/Machine Learning/HERA Long Document Summarization.md]] | Context packaging and reordering framework for long-document summarization; outperforms extractive baselines and vanilla LLM summarization without fine-tuning |
+
+**AI Context:** This file is the entry point for the Machine Learning notes. It maps the three tracks (foundations, generalization, classical algorithms), states prerequisites, and links every note in reading order. Use it to navigate or to check what's been covered before asking for new material.
