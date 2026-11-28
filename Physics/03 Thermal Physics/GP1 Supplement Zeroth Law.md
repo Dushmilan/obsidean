@@ -7,6 +7,7 @@ tags: [university, gp1, physics, thermal, zeroth-law, temperature, supplement]
 aliases: [Zeroth Law of Thermodynamics]
 ---
 
+> **Classification:** [[Physics/03 Thermal Physics/03 Thermal Physics_Index|Thermal Physics]] · [[Physics/03 Thermal Physics/03.1 Temperature Heat|03.1 Temperature & Heat]] · [[Maths/Abstract Algebra 1/01 Sets Relations Functions|Abstract Algebra 1 — Equivalence Relations]] | **Base:** `Physics/03 Thermal Physics/` | **Up:** [[03 Thermal Physics_Index]] → [[Physics_Index]] → [[Vault-Index]] | **Origin:** [[Physics/Cross/GP1 Syllabus Map|GP1 Syllabus Map]]
 
 # GP1 Supplement — The Zeroth Law of Thermodynamics
 
@@ -20,6 +21,7 @@ $$
 (A \sim C) \;\wedge\; (B \sim C) \;\Longrightarrow\; A \sim B.
 $$
 
+Thermal equilibrium "$\sim$" is therefore an **equivalence relation** (reflexive, symmetric, transitive — same structure as [[Maths/Abstract Algebra 1/01 Sets Relations Functions|equivalence relations in algebra]]). Its equivalence classes are exactly what we call *temperature*: all bodies in one class share one number $T$. A thermometer works because it can be brought into equilibrium with anything without disturbing it much (tiny heat capacity).
 
 Consequences:
 - Heat flows spontaneously only between bodies in different classes, from higher $T$ to lower $T$.
@@ -43,5 +45,6 @@ Consequences:
 
 Chain of thermodynamics for this course: Zeroth Law makes $T$ definable → First Law ([[Physics/03 Thermal Physics/03.3 First Law|03.3]]) accounts energy changes via $\Delta U = Q - W$ → Second Law ([[Physics/03 Thermal Physics/03.5 Second Law|03.5]]) dictates which directions are possible and sets engine limits → machines exploit these rules ([[GP1 Supplement Thermal Machines]]).
 
+> **Attached to:** [[Physics/03 Thermal Physics/03 Thermal Physics_Index]] (as 03.0 Foundation — precedes 03.1) · [[Cross/Physics Cross_Index|Physics Cross]] · [[Maths/Maths|Mathematics — Equivalence Relations]]
 
 ---

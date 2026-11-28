@@ -8,6 +8,8 @@ tags: [maths, applied, statics, a-level]
 
 > Topic 3
 
+**Syllabus:** GCE A/L Combined Mathematics (021) — Paper II: Applied Mathematics, Topic 3
+
 ---
 
 ## Subtopics

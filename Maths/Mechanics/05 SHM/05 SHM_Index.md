@@ -8,6 +8,8 @@ tags: [maths, applied, shm, a-level]
 
 > Topic 5
 
+**Syllabus:** GCE A/L Combined Mathematics (021) — Paper II: Applied Mathematics, Topic 5
+
 ---
 
 ## Subtopics

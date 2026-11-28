@@ -8,6 +8,8 @@ tags: [maths, applied, circular-motion, a-level]
 
 > Topic 4
 
+**Syllabus:** GCE A/L Combined Mathematics (021) — Paper II: Applied Mathematics, Topic 4
+
 ---
 
 ## Subtopics

@@ -8,6 +8,8 @@ tags: [maths, applied, dynamics, a-level]
 
 > Topic 2
 
+**Syllabus:** GCE A/L Combined Mathematics (021) — Paper II: Applied Mathematics, Topic 2
+
 ---
 
 ## Subtopics

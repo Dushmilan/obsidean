@@ -8,6 +8,8 @@ oi
 
 > Topic 1
 
+**Syllabus:** GCE A/L Combined Mathematics (021) — Paper II: Applied Mathematics, Topic 1
+
 ---
 
 ## Subtopics

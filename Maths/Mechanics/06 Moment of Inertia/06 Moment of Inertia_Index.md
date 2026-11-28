@@ -8,6 +8,8 @@ tags: [maths, applied, moment-of-inertia, a-level]
 
 > Topic 6
 
+**Syllabus:** GCE A/L Combined Mathematics (021) — Paper II: Applied Mathematics, Topic 6
+
 ---
 
 ## Subtopics
