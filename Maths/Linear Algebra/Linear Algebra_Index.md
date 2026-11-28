@@ -28,7 +28,7 @@ Each cluster is its own sub-vault with an `_Index.md` and deep sub-notes.
 | 10 | **Graphs, Networks, Incidence** | [[10 Graphs Networks/10 Graphs Networks_Index.md]] | L12 | 3 |
 | 11 | **Quiz 1 — Synthesis** | [[11 Quiz Synthesis/11 Quiz Synthesis_Index.md]] | L13 | 1 |
 | 12 | **Orthogonality** | [[12 Orthogonality/12 Orthogonality_Index.md]] | L14 | 3 |
-| 13 | **Projections & Least Squares** | [[13 Projections LeastSquares/13 Projections LeastSquares_Index.md]] | L15 | 3 |
+| 13 | **Projections & Least Squares** | [[13 Projections Least Squares/13 Projections Least Squares_Index.md]] | L15 | 3 |
 | 14 | **Determinants** | [[14 Determinants/14 Determinants_Index.md]] | L18–L20 | 2 |
 | 15 | **Projection Matrices & Gram-Schmidt** | [[15 Projection Matrices Gram Schmidt/15 Projection Matrices Gram Schmidt_Index.md]] | L16–L17 | 2 |
 | 16 | **Eigenvalues & Eigenvectors** | [[16 Eigenvalues Eigenvectors/16 Eigenvalues Eigenvectors_Index.md]] | L21 | 2 |

@@ -55,7 +55,7 @@ tags:
 | 10 | **Graphs, Networks, Incidence** | [[10 Graphs Networks/10 Graphs Networks_Index]] | L12 | 2 |
 | 11 | **Quiz 1 — Synthesis** | [[11 Quiz Synthesis/11 Quiz Synthesis_Index]] | L13 | 1 |
 | 12 | **Orthogonality** | [[12 Orthogonality/12 Orthogonality_Index]] | L14 | 2 |
-| 13 | **Projections & Least Squares** | [[13 Projections LeastSquares/13 Projections LeastSquares_Index]] | L15 | 2 |
+| 13 | **Projections & Least Squares** | [[13 Projections Least Squares/13 Projections Least Squares_Index]] | L15 | 2 |
 | 14 | **Determinants** | [[14 Determinants/14 Determinants_Index]] | L18–L20 | 2 |
 
 ### Remaining (L33–L35)
