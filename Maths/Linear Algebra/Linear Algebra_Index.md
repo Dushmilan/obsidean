@@ -73,5 +73,6 @@ Each cluster is its own sub-vault with an `_Index.md` and deep sub-notes.
 
 ### Child Indexes
 - [[Maths/Cross/Maths Cross_Index]]
+- [[Cross_Index]]
 - [[Maths/Linear Algebra/Reference/Reference_Index]]
 - [[Maths/Linear Algebra/Proofs/Proofs_Index]]
